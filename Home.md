@@ -37,7 +37,7 @@ This will prompt the user to:
  - accept all snap permissions
 
 This function accepts the configuration object for defining network properties, the same as `configure` method from [Solana Snap API](https://github.com/cavanmflynn/solsnap/wiki/API-Documentation).
-After successful installation, it will return `MetamaskSolanaSnap` object ([see Architecture overview for details](#architecture)).
+After successful installation, it will return a `MetamaskSolanaSnap` object.
 
 2) **Invoke Solana Snap API**
 
