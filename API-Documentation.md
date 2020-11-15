@@ -132,6 +132,8 @@ Sending a transaction is two-step process. First, sign a transaction using the `
 
 </details>
 
+---
+
 <!--- sendTransaction -->
 <details>
   <summary>
